@@ -54,6 +54,7 @@ Studiram **Harvardov CS50x** kako bih ojačao temelje računarstva uz samostalni
 
 - **Artificial Intelligence Fundamentals — IBM SkillsBuild** · 2026-12-29 · [Provjeri certifikat](https://www.credly.com/badges/ef6ff6f8-cf2e-4a1b-957a-0fc673aa7e0f/public_url)
 - **Introduction to LLM Architectures and AMD AI Models — AMD AI Academy** · 2026-12-28 · [Pogledaj certifikat (PDF)](certificates/AMD-AI-Academy-LLM-Architectures.pdf)
+- **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Pogledaj certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 
 
 ---
