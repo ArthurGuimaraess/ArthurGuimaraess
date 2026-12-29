@@ -49,6 +49,11 @@ Studiram **Harvardov CS50x** kako bih ojačao temelje računarstva uz samostalni
 
 **Gradim, testiram i unapređujem — korak po korak.** 🚀
 
+## Sertifikati
+
+- **Artificial Intelligence Fundamentals — IBM SkillsBuild** · 2026-12-29 · [Proveri sertifikat](https://www.credly.com/badges/ef6ff6f8-cf2e-4a1b-957a-0fc673aa7e0f/public_url)
+
+
 ---
 
 📍 Brazil · 🇧🇷 Brazilsko poreklo · 🇧🇦 Bosansko poreklo · 🇪🇸 Špansko poreklo · [GitHub](https://github.com/ArthurGuimaraess)
