@@ -50,6 +50,11 @@ I'm studying **Harvard's CS50x** to strengthen my computer science foundations a
 
 **Building, testing and improving — one iteration at a time.** 🚀
 
+## Certifications
+
+- **Artificial Intelligence Fundamentals — IBM SkillsBuild** · 2026-12-29 · [Verify credential](https://www.credly.com/badges/ef6ff6f8-cf2e-4a1b-957a-0fc673aa7e0f/public_url)
+
+
 ---
 
 📍 Brazil · 🇧🇷 Brazilian roots · 🇧🇦 Bosnian roots · 🇪🇸 Spanish roots · [GitHub](https://github.com/ArthurGuimaraess)
