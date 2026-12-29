@@ -56,6 +56,7 @@ Ich lerne mit **Harvard CS50x**, um meine Grundlagen der Informatik parallel zur
 - **Introduction to LLM Architectures and AMD AI Models — AMD AI Academy** · 2026-12-28 · [Zertifikat ansehen (PDF)](certificates/AMD-AI-Academy-LLM-Architectures.pdf)
 - **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Zertifikat ansehen (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 - **Introduction to RAG — AMD AI Academy** · 2026-12-29 · [Zertifikat ansehen (PDF)](certificates/AMD-AI-Academy-Introduction-to-RAG.pdf)
+- **Introduction to Quantization — AMD AI Academy** · 2026-12-29 · [Zertifikat ansehen (PDF)](certificates/AMD-AI-Academy-Introduction-to-Quantization.pdf)
 
 
 ---

@@ -56,6 +56,7 @@ Jeg studerer **Harvards CS50x** for at styrke mit fundament inden for datalogi s
 - **Introduction to LLM Architectures and AMD AI Models — AMD AI Academy** · 2026-12-28 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-LLM-Architectures.pdf)
 - **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 - **Introduction to RAG — AMD AI Academy** · 2026-12-29 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-RAG.pdf)
+- **Introduction to Quantization — AMD AI Academy** · 2026-12-29 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Quantization.pdf)
 
 
 ---
