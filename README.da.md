@@ -53,6 +53,7 @@ Jeg studerer **Harvards CS50x** for at styrke mit fundament inden for datalogi s
 ## Certificeringer
 
 - **Artificial Intelligence Fundamentals — IBM SkillsBuild** · 2026-12-29 · [Bekræft certifikat](https://www.credly.com/badges/ef6ff6f8-cf2e-4a1b-957a-0fc673aa7e0f/public_url)
+- **Introduction to LLM Architectures and AMD AI Models — AMD AI Academy** · 2026-12-28 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-LLM-Architectures.pdf)
 
 
 ---
