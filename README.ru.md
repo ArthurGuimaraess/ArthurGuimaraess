@@ -34,6 +34,12 @@ NORA — совместный проект команды основателей
 
 **[Версия v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab/releases/tag/v0.1.0)**
 
+### [Agentic Research Lab v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab)
+
+Экспериментальный локальный ИИ-помощник для исследований на Python, LangGraph, SQLite и Gradio. Включает подтверждение человеком, сохранение контрольных точек, происхождение цитат и ограничения выполнения. Пройдены 67 автоматизированных тестов, включая браузерные; качество реальных моделей и готовность к эксплуатации пока не подтверждены.
+
+**[Предварительный выпуск v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
+
 ## Технологии и направления работы
 
 - **Backend:** Python, FastAPI, REST API, SQLite
