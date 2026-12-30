@@ -13,7 +13,7 @@ Razvijam i unapređujem softverske projekte tako što razumem stvarne potrebe, o
 
 🇧🇷 Portugalski · 🇩🇪 Nemački · 🇬🇧 Engleski · 🇷🇺 Ruski · 🇪🇸 Španski · 🇫🇷 Francuski · 🇩🇰 Danski · 🇧🇦 Bosanski · 🇷🇸 Srpski · 🇵🇱 Poljski · 🇺🇦 Ukrajinski
 
-## Istaknuti projekat
+## Istaknuti projekti
 
 ### ✳ [NORA — Nježniji digitalni saputnik za svakodnevni život](https://github.com/ArthurGuimaraess/nora-personal-assistant)
 
@@ -26,6 +26,12 @@ Smer proizvoda uzima u obzir iskustva osoba koje žive s depresijom, anksioznoš
 **Tehnologije:** Python · FastAPI · JavaScript · HTML/CSS · SQLite · REST API-ji · Java · Android Studio · Gradle · Pytest
 
 ➡️ **[Pogledaj NORA repozitorij](https://github.com/ArthurGuimaraess/nora-personal-assistant)**
+
+### [RAG Intelligence Lab v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab)
+
+Lokalni istraživački prototip otvorenog koda za odgovaranje na pitanja uz pronalaženje informacija. Kombinuje BM25, gusto semantičko pretraživanje i hibridno spajanje rangiranja (RRF); vraća doslovne odlomke sa citatima ili se uzdržava od odgovora. Uključuje skripte za reproduktivnu evaluaciju i 382 uspešno završena automatizovana testa. MIT licenca. Evaluacija na sintetičkim podacima; opšta tačnost odgovora i spremnost za produkciju nisu potvrđene.
+
+**[Verzija v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab/releases/tag/v0.1.0)**
 
 ## Tehnologije i oblasti rada
 
