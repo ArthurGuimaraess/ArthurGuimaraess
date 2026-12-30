@@ -33,6 +33,12 @@ Lokalny, otwartoźródłowy prototyp badawczy do odpowiadania na pytania z wykor
 
 **[Wersja v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab/releases/tag/v0.1.0)**
 
+### [Agentic Research Lab v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab)
+
+Eksperymentalny lokalny asystent badawczy AI oparty na Pythonie, LangGraph, SQLite i Gradio. Obejmuje zatwierdzanie przez człowieka, trwałe punkty kontrolne, pochodzenie cytatów i limity wykonania. Przeszedł 67 testów automatycznych, w tym przeglądarkowych; jakość rzeczywistych modeli i gotowość produkcyjna nie zostały jeszcze zweryfikowane.
+
+**[Wersja wstępna v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
+
 ## Technologie i obszary pracy
 
 - **Backend:** Python, FastAPI, REST API i SQLite
