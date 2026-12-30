@@ -34,6 +34,12 @@ Local, open-source research prototype for retrieval-augmented question answering
 
 **[Release v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab/releases/tag/v0.1.0)**
 
+### [Agentic Research Lab v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab)
+
+Experimental local AI research assistant built with Python, LangGraph, SQLite and Gradio. Includes human approval, checkpoint persistence, citation provenance and bounded execution. 67 automated tests passed, including browser checks; real-model quality and production readiness remain unvalidated.
+
+**[Pre-release v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
+
 ## What I work with
 
 - **Backend:** Python, FastAPI, REST APIs, SQLite
