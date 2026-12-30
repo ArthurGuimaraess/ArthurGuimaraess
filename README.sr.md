@@ -33,6 +33,12 @@ Lokalni istraživački prototip otvorenog koda za odgovaranje na pitanja uz pron
 
 **[Verzija v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab/releases/tag/v0.1.0)**
 
+### [Agentic Research Lab v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab)
+
+Eksperimentalni lokalni AI asistent za istraživanje razvijen uz Python, LangGraph, SQLite i Gradio. Uključuje ljudsko odobrenje, trajno čuvanje kontrolnih tačaka, poreklo citata i ograničenja izvršavanja. Prošao je 67 automatizovanih testova, uključujući testove u pregledaču; kvalitet stvarnih modela i spremnost za produkciju još nisu potvrđeni.
+
+**[Predizdanje v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
+
 ## Tehnologije i oblasti rada
 
 - **Backend:** Python, FastAPI, REST API-ji i SQLite
