@@ -62,6 +62,7 @@ Uczę się w ramach **Harvard CS50x**, aby wzmocnić podstawy informatyki równo
 - **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Zobacz certyfikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 - **Introduction to RAG — AMD AI Academy** · 2026-12-29 · [Zobacz certyfikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-RAG.pdf)
 - **Introduction to Quantization — AMD AI Academy** · 2026-12-29 · [Zobacz certyfikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Quantization.pdf)
+- **Securing Agents with OpenShell and NemoClaw — NVIDIA DLI** · 2026-12-30 · Odznaka ukończenia kursu; nie jest certyfikatem DLI · [Zobacz odznakę (PDF)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.pdf) · [Zobacz odznakę (WebP)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.webp)
 
 
 ---

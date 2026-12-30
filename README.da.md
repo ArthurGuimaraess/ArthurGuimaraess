@@ -63,6 +63,7 @@ Jeg studerer **Harvards CS50x** for at styrke mit fundament inden for datalogi s
 - **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 - **Introduction to RAG — AMD AI Academy** · 2026-12-29 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-RAG.pdf)
 - **Introduction to Quantization — AMD AI Academy** · 2026-12-29 · [Se certifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Quantization.pdf)
+- **Securing Agents with OpenShell and NemoClaw — NVIDIA DLI** · 2026-12-30 · Kursusbadge; ikke et DLI-certifikat · [Se badge (PDF)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.pdf) · [Se badge (WebP)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.webp)
 
 
 ---
