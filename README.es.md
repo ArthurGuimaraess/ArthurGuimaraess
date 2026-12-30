@@ -14,7 +14,7 @@ Desarrollo y mejoro proyectos de software entendiendo necesidades reales, diseñ
 🇧🇷 Portugués · 🇩🇪 Alemán · 🇬🇧 Inglés · 🇷🇺 Ruso · 🇪🇸 Español · 🇫🇷 Francés · 🇩🇰 Danés · 🇧🇦 Bosnio · 🇷🇸 Serbio · 🇵🇱 Polaco · 🇺🇦 Ucraniano
 
 
-## Proyecto destacado
+## Proyectos destacados
 
 ### ✳ [NORA — Una compañera digital más amable para el día a día](https://github.com/ArthurGuimaraess/nora-personal-assistant)
 
@@ -27,6 +27,12 @@ La visión del producto tiene en cuenta las experiencias de personas que viven c
 **Tecnologías:** Python · FastAPI · JavaScript · HTML/CSS · SQLite · APIs REST · Java · Android Studio · Gradle · Pytest
 
 ➡️ **[Explorar el repositorio de NORA](https://github.com/ArthurGuimaraess/nora-personal-assistant)**
+
+### [RAG Intelligence Lab v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab)
+
+Prototipo local de investigación de código abierto para responder preguntas mediante recuperación de información. Combina BM25, recuperación semántica densa y fusión híbrida de rankings (RRF); devuelve extractos textuales con citas o se abstiene. Incluye scripts de evaluación reproducible y 382 pruebas automatizadas superadas. Licencia MIT. Evaluación con datos sintéticos; no se han validado la precisión general de las respuestas ni la preparación para producción.
+
+**[Versión v0.1.0](https://github.com/ArthurGuimaraess/rag-intelligence-lab/releases/tag/v0.1.0)**
 
 ## Tecnologías y áreas de trabajo
 
