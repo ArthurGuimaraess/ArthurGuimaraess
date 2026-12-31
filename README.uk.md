@@ -68,6 +68,10 @@ NORA — спільний проєкт команди засновників. Й
 - **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Переглянути сертифікат (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 - **Introduction to RAG — AMD AI Academy** · 2026-12-29 · [Переглянути сертифікат (PDF)](certificates/AMD-AI-Academy-Introduction-to-RAG.pdf)
 - **Introduction to Quantization — AMD AI Academy** · 2026-12-29 · [Переглянути сертифікат (PDF)](certificates/AMD-AI-Academy-Introduction-to-Quantization.pdf)
+- **Introduction to Networking — NVIDIA** · 2026-12-31 · Сертифікат про завершення курсу · [Переглянути сертифікат (PDF)](certificates/NVIDIA-Introduction-to-Networking.pdf)
+- **InfiniBand Essentials — NVIDIA** · 2026-12-31 · Сертифікат про завершення курсу · [Переглянути сертифікат (PDF)](certificates/NVIDIA-InfiniBand-Essentials.pdf)
+- **Cumulus Linux Essentials — NVIDIA** · 2026-12-31 · Відзнака за проходження курсу · [Переглянути відзнаку (PDF)](certificates/NVIDIA-Cumulus-Linux-Essentials-Badge.pdf)
+- **Base Command Manager Administration — NVIDIA** · 2026-12-31 · Сертифікат про завершення курсу · [Переглянути сертифікат (PDF)](certificates/NVIDIA-Base-Command-Manager-Administration.pdf)
 - **Securing Agents with OpenShell and NemoClaw — NVIDIA DLI** · 2026-12-30 · Відзнака за проходження курсу; не сертифікат DLI · [Переглянути відзнаку (PDF)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.pdf) · [Переглянути відзнаку (WebP)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.webp)
 
 

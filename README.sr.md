@@ -68,6 +68,10 @@ Studiram **Harvardov CS50x** kako bih ojačao temelje računarstva uz samostalni
 - **Introduction to Prompting — AMD AI Academy** · 2026-12-28 · [Pogledaj sertifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Prompting.pdf)
 - **Introduction to RAG — AMD AI Academy** · 2026-12-29 · [Pogledaj sertifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-RAG.pdf)
 - **Introduction to Quantization — AMD AI Academy** · 2026-12-29 · [Pogledaj sertifikat (PDF)](certificates/AMD-AI-Academy-Introduction-to-Quantization.pdf)
+- **Introduction to Networking — NVIDIA** · 2026-12-31 · Sertifikat o završetku kursa · [Pogledaj sertifikat (PDF)](certificates/NVIDIA-Introduction-to-Networking.pdf)
+- **InfiniBand Essentials — NVIDIA** · 2026-12-31 · Sertifikat o završetku kursa · [Pogledaj sertifikat (PDF)](certificates/NVIDIA-InfiniBand-Essentials.pdf)
+- **Cumulus Linux Essentials — NVIDIA** · 2026-12-31 · Značka završetka kursa · [Pogledaj značku (PDF)](certificates/NVIDIA-Cumulus-Linux-Essentials-Badge.pdf)
+- **Base Command Manager Administration — NVIDIA** · 2026-12-31 · Sertifikat o završetku kursa · [Pogledaj sertifikat (PDF)](certificates/NVIDIA-Base-Command-Manager-Administration.pdf)
 - **Securing Agents with OpenShell and NemoClaw — NVIDIA DLI** · 2026-12-30 · Značka završetka kursa; nije DLI sertifikat · [Pogledaj značku (PDF)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.pdf) · [Pogledaj značku (WebP)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.webp)
 
 
