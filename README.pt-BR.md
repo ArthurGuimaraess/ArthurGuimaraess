@@ -74,6 +74,9 @@ Estou estudando o **CS50x de Harvard** para fortalecer minha base em ciência da
 - **Cumulus Linux Essentials — NVIDIA** · 2026-12-31 · Badge de conclusão de curso · [Ver badge (PDF)](certificates/NVIDIA-Cumulus-Linux-Essentials-Badge.pdf)
 - **Base Command Manager Administration — NVIDIA** · 2026-12-31 · Certificado de conclusão · [Ver certificado (PDF)](certificates/NVIDIA-Base-Command-Manager-Administration.pdf)
 - **Securing Agents with OpenShell and NemoClaw — NVIDIA DLI** · 2026-12-30 · Badge de conclusão de curso; não é certificado DLI · [Ver badge (PDF)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.pdf) · [Ver badge (WebP)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.webp)
+- **Fundamentals of Deep Learning – Course Completed — Nebius Academy** · 2026-12-31 · Badge de conclusão de curso · [Verificar credencial](https://www.credly.com/badges/694723c2-f5c9-4679-b18f-bb8916b48ace/public_url)
+- **Getting Started with NVIDIA DSX Air — NVIDIA** · 2026-12-31 · Certificado de conclusão · [Ver certificado (PDF)](certificates/NVIDIA-Getting-Started-with-DSX-Air.pdf)
+- **Agentic AI Explained** · 2026-12-31 · Badge de conclusão de curso; não é certificado DLI; não emitido nem verificado pela NVIDIA · [Ver badge (PDF)](certificates/Agentic-AI-Explained-Course-Badge.pdf)
 
 
 ---

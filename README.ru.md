@@ -74,6 +74,9 @@ NORA — совместный проект команды основателей
 - **Cumulus Linux Essentials — NVIDIA** · 2026-12-31 · Значок прохождения курса · [Посмотреть значок (PDF)](certificates/NVIDIA-Cumulus-Linux-Essentials-Badge.pdf)
 - **Base Command Manager Administration — NVIDIA** · 2026-12-31 · Сертификат об окончании курса · [Посмотреть сертификат (PDF)](certificates/NVIDIA-Base-Command-Manager-Administration.pdf)
 - **Securing Agents with OpenShell and NemoClaw — NVIDIA DLI** · 2026-12-30 · Значок прохождения курса; не сертификат DLI · [Посмотреть значок (PDF)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.pdf) · [Посмотреть значок (WebP)](certificates/NVIDIA-DLI-NemoClaw-Course-Badge.webp)
+- **Fundamentals of Deep Learning – Course Completed — Nebius Academy** · 2026-12-31 · Значок прохождения курса · [Проверить документ](https://www.credly.com/badges/694723c2-f5c9-4679-b18f-bb8916b48ace/public_url)
+- **Getting Started with NVIDIA DSX Air — NVIDIA** · 2026-12-31 · Сертификат о прохождении курса · [Посмотреть сертификат (PDF)](certificates/NVIDIA-Getting-Started-with-DSX-Air.pdf)
+- **Agentic AI Explained** · 2026-12-31 · Значок прохождения курса; не сертификат DLI; не выдан и не проверен NVIDIA · [Посмотреть значок (PDF)](certificates/Agentic-AI-Explained-Course-Badge.pdf)
 
 
 ---
