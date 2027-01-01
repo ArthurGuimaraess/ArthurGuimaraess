@@ -40,6 +40,10 @@ Eksperimentalni lokalni AI asistent za istraživanje razvijen uz Python, LangGra
 
 **[Predizdanje v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
 
+### [GAIA Multimodal Research Agent](https://github.com/ArthurGuimaraess/gaia-multimodal-agent)
+
+Edukativni multimodalni istraživački agent razvijen tokom kursa Hugging Face Agents Course, uz LangGraph, Groq i Qwen. Izvorna GAIA evaluacija: 30% (6/20). Objavljena verzija: 21/21 uspješnih offline testova.
+
 ## Tehnologije i oblasti rada
 
 - **Backend:** Python, FastAPI, REST API-ji i SQLite

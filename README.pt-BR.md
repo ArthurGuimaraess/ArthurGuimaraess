@@ -40,6 +40,10 @@ Assistente experimental de pesquisa com IA local, desenvolvido com Python, LangG
 
 **[Pré-lançamento v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
 
+### [GAIA Multimodal Research Agent](https://github.com/ArthurGuimaraess/gaia-multimodal-agent)
+
+Agente educacional de pesquisa multimodal desenvolvido durante o Hugging Face Agents Course, utilizando LangGraph, Groq e Qwen. Avaliação GAIA original: 30% (6/20). Versão publicada: 21/21 testes offline aprovados.
+
 ## Com o que trabalho
 
 - **Backend:** Python, FastAPI, APIs REST e SQLite

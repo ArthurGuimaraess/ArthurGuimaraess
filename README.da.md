@@ -40,6 +40,10 @@ Eksperimentel lokal AI-forskningsassistent med Python, LangGraph, SQLite og Grad
 
 **[Forhåndsudgivelse v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
 
+### [GAIA Multimodal Research Agent](https://github.com/ArthurGuimaraess/gaia-multimodal-agent)
+
+Multimodal forskningsagent udviklet som undervisningsprojekt under Hugging Face Agents Course med LangGraph, Groq og Qwen. Oprindelig GAIA-evaluering: 30% (6/20). Udgivet version: 21/21 beståede offline-tests.
+
 ## Teknologier og arbejdsområder
 
 - **Backend:** Python, FastAPI, REST-API'er og SQLite

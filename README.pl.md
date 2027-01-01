@@ -39,6 +39,10 @@ Eksperymentalny lokalny asystent badawczy AI oparty na Pythonie, LangGraph, SQLi
 
 **[Wersja wstępna v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
 
+### [GAIA Multimodal Research Agent](https://github.com/ArthurGuimaraess/gaia-multimodal-agent)
+
+Edukacyjny multimodalny agent badawczy opracowany podczas Hugging Face Agents Course z wykorzystaniem LangGraph, Groq i Qwen. Pierwotna ewaluacja GAIA: 30% (6/20). Opublikowana wersja: 21/21 zaliczonych testów offline.
+
 ## Technologie i obszary pracy
 
 - **Backend:** Python, FastAPI, REST API i SQLite

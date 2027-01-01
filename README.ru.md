@@ -40,6 +40,10 @@ NORA — совместный проект команды основателей
 
 **[Предварительный выпуск v0.1.0](https://github.com/ArthurGuimaraess/agentic-research-lab/releases/tag/v0.1.0)**
 
+### [GAIA Multimodal Research Agent](https://github.com/ArthurGuimaraess/gaia-multimodal-agent)
+
+Учебный мультимодальный исследовательский агент, разработанный в рамках Hugging Face Agents Course с использованием LangGraph, Groq и Qwen. Исходная оценка GAIA: 30% (6/20). Опубликованная версия: 21/21 успешно пройденных офлайн-тестов.
+
 ## Технологии и направления работы
 
 - **Backend:** Python, FastAPI, REST API, SQLite
