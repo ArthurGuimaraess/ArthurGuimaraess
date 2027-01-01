@@ -77,6 +77,8 @@ NORA — совместный проект команды основателей
 - **Fundamentals of Deep Learning – Course Completed — Nebius Academy** · 2026-12-31 · Значок прохождения курса · [Проверить документ](https://www.credly.com/badges/694723c2-f5c9-4679-b18f-bb8916b48ace/public_url)
 - **Getting Started with NVIDIA DSX Air — NVIDIA** · 2026-12-31 · Сертификат о прохождении курса · [Посмотреть сертификат (PDF)](certificates/NVIDIA-Getting-Started-with-DSX-Air.pdf)
 - **Agentic AI Explained** · 2026-12-31 · Значок прохождения курса; не сертификат DLI; не выдан и не проверен NVIDIA · [Посмотреть значок (PDF)](certificates/Agentic-AI-Explained-Course-Badge.pdf)
+- **Fundamentals of Agents — Hugging Face** · 2027-01-01 · Сертификат достижения (раздел 1) · [Посмотреть сертификат (WebP)](certificates/HuggingFace-Fundamentals-of-Agents.webp)
+- **Hugging Face Agents Course — Hugging Face** · 2027-01-01 · Сертификат отличия (полный курс) · [Посмотреть сертификат (PDF)](certificates/HuggingFace-Agents-Course-Certificate-of-Excellence.pdf)
 
 
 ---

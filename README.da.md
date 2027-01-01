@@ -77,6 +77,8 @@ Jeg studerer **Harvards CS50x** for at styrke mit fundament inden for datalogi s
 - **Fundamentals of Deep Learning – Course Completed — Nebius Academy** · 2026-12-31 · Kursusbadge · [Bekræft kursusbevis](https://www.credly.com/badges/694723c2-f5c9-4679-b18f-bb8916b48ace/public_url)
 - **Getting Started with NVIDIA DSX Air — NVIDIA** · 2026-12-31 · Kursusbevis · [Se kursusbevis (PDF)](certificates/NVIDIA-Getting-Started-with-DSX-Air.pdf)
 - **Agentic AI Explained** · 2026-12-31 · Kursusbadge; ikke et DLI-certifikat; ikke udstedt eller verificeret af NVIDIA · [Se badge (PDF)](certificates/Agentic-AI-Explained-Course-Badge.pdf)
+- **Fundamentals of Agents — Hugging Face** · 2027-01-01 · Præstationscertifikat (enhed 1) · [Se certifikat (WebP)](certificates/HuggingFace-Fundamentals-of-Agents.webp)
+- **Hugging Face Agents Course — Hugging Face** · 2027-01-01 · Ekscellencecertifikat (hele kurset) · [Se certifikat (PDF)](certificates/HuggingFace-Agents-Course-Certificate-of-Excellence.pdf)
 
 
 ---

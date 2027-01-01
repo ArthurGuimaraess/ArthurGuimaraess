@@ -77,6 +77,8 @@ Ich lerne mit **Harvard CS50x**, um meine Grundlagen der Informatik parallel zur
 - **Fundamentals of Deep Learning – Course Completed — Nebius Academy** · 2026-12-31 · Kursabschlussabzeichen · [Nachweis prüfen](https://www.credly.com/badges/694723c2-f5c9-4679-b18f-bb8916b48ace/public_url)
 - **Getting Started with NVIDIA DSX Air — NVIDIA** · 2026-12-31 · Kursabschlusszertifikat · [Zertifikat ansehen (PDF)](certificates/NVIDIA-Getting-Started-with-DSX-Air.pdf)
 - **Agentic AI Explained** · 2026-12-31 · Kursabschlussabzeichen; kein DLI-Zertifikat; nicht von NVIDIA ausgestellt oder verifiziert · [Abzeichen ansehen (PDF)](certificates/Agentic-AI-Explained-Course-Badge.pdf)
+- **Fundamentals of Agents — Hugging Face** · 2027-01-01 · Leistungszertifikat (Einheit 1) · [Zertifikat ansehen (WebP)](certificates/HuggingFace-Fundamentals-of-Agents.webp)
+- **Hugging Face Agents Course — Hugging Face** · 2027-01-01 · Exzellenzzertifikat (gesamter Kurs) · [Zertifikat ansehen (PDF)](certificates/HuggingFace-Agents-Course-Certificate-of-Excellence.pdf)
 
 
 ---

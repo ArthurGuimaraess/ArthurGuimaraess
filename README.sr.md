@@ -76,6 +76,8 @@ Studiram **Harvardov CS50x** kako bih ojačao temelje računarstva uz samostalni
 - **Fundamentals of Deep Learning – Course Completed — Nebius Academy** · 2026-12-31 · Značka završetka kursa · [Proveri akreditiv](https://www.credly.com/badges/694723c2-f5c9-4679-b18f-bb8916b48ace/public_url)
 - **Getting Started with NVIDIA DSX Air — NVIDIA** · 2026-12-31 · Sertifikat o završetku kursa · [Pogledaj sertifikat (PDF)](certificates/NVIDIA-Getting-Started-with-DSX-Air.pdf)
 - **Agentic AI Explained** · 2026-12-31 · Značka završetka kursa; nije DLI sertifikat; nije izdata niti verifikovana od strane NVIDIA · [Pogledaj značku (PDF)](certificates/Agentic-AI-Explained-Course-Badge.pdf)
+- **Fundamentals of Agents — Hugging Face** · 2027-01-01 · Sertifikat o postignuću (jedinica 1) · [Pogledaj sertifikat (WebP)](certificates/HuggingFace-Fundamentals-of-Agents.webp)
+- **Hugging Face Agents Course — Hugging Face** · 2027-01-01 · Sertifikat izvrsnosti (ceo kurs) · [Pogledaj sertifikat (PDF)](certificates/HuggingFace-Agents-Course-Certificate-of-Excellence.pdf)
 
 
 ---
